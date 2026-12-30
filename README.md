@@ -2,7 +2,7 @@
 
 **Know exactly when your shuttle arrives, and get there door to door.**
 
-BearBus is an iOS app for campus shuttle riders. This repository holds its public website, which is served with GitHub Pages at **[tpanja.github.io/bearbus-site](https://tpanja.github.io/bearbus-site/)**. The app itself is built in Swift and kept in a separate private repository.
+BearBus is an iOS and Android app for campus shuttle riders. This repository holds its public website, which is served with GitHub Pages at **[tpanja.github.io/bearbus-site](https://tpanja.github.io/bearbus-site/)**. The app itself is built in Swift (iOS) and Kotlin (Android) and is not part of this repository.
 
 ## Features
 
