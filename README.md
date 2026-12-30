@@ -22,7 +22,7 @@ BearBus is an iOS app for campus shuttle riders. This repository holds its publi
 
 ## Status
 
-Coming soon to the App Store.
+Available on the [App Store](https://apps.apple.com/us/app/bearbus/id6816175995).
 
 ---
 
